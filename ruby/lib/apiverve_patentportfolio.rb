@@ -4,6 +4,6 @@ require_relative "apiverve_patentportfolio/client"
 
 module APIVerve
   module Patentportfolio
-    VERSION = "1.2.8"
+    VERSION = "1.2.9"
   end
 end
